@@ -87,6 +87,8 @@ def main():
                 argv = ['cargo', 'mutants', '--file', ','.join(files), '--timeout', '90', '--build-timeout', '240',
                         '--output', os.path.join(LOGS, 'mutants')]
                 run(gates, 'G6', 'mutants (changed files)', 'g6_mutants.log', argv, cwd=a.crate)
+        run(gates, 'G11', 'text lint (Arabic docs)', 'g11_textlint.log',
+            [sys.executable, os.path.join(ROOT, 'tools', 'check-text.py'), '--strict'], cwd=ROOT)
         run(gates, 'G8', 'scope (git diff vs declared paths)', 'g8_scope.log',
             [sys.executable, os.path.join(ROOT, 'tools', 'scope_check.py'), a.crate, a.changed], cwd=ROOT)
     if a.package and os.path.exists(os.path.join(a.package, 'MANIFEST.sha256')):
