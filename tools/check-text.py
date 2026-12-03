@@ -18,7 +18,7 @@ HARD = {
 }
 
 # كلمات مشروعة تبدو كأخطاء (و/لـ + مصطلح تقني)
-ALLOW = re.compile(r'^(و|ف|ل|لل|ب|ك|ال)?ـ?(prosody|parser|check|ORACLE|Display|work|PhoneticHash|CoreHash|marks|flags|tests?|cargo|git|README)$', re.I)
+ALLOW = re.compile(r'^(و|ف|ل|لل|ب|ك|ال)?ـ?(prosody|parser|check|ORACLE|Display|work|PhoneticHash|CoreHash|marks|flags|tests?|cargo|git|README|fmt|clippy|PR|HTML|JSON)$', re.I)
 
 def main():
     strict = '--strict' in sys.argv
