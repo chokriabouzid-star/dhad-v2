@@ -1,11 +1,18 @@
+# Build artifacts
 target/
 target-*/
 mutants.out*/
 !mutants.out/
 out/logs/mutants/
-*.zip
-!SEALS/*.zip
-.cache/
-.DS_Store
+
+# Env / secrets — never commit
 .env
 *.token
+!.gitignore
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Local unpacked verify data (large; unpack via tools/unpack-verify.sh)
+verify/k1b-corpus-diff.tsv
