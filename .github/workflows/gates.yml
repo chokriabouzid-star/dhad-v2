@@ -1,0 +1,29 @@
+name: gates
+on:
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+jobs:
+  gates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - name: provenance/env
+        run: |
+          rustc --version; cargo --version
+          python3 --version
+      - name: G1 fmt
+        working-directory: crate
+        run: cargo fmt --check
+      - name: G2 clippy
+        working-directory: crate
+        run: cargo clippy --all-targets -- -D warnings
+      - name: G3 test (debug, unit only)
+        working-directory: crate
+        run: cargo test --lib --tests -- --skip verify_ --skip oracle --skip order_cases
+      - name: publish summary
+        if: always()
+        run: echo "الأرقام الكاملة تُشغَّل عندي محليًّا مع بيانات verify/ المحمية؛ هنا البوابات القابلة للتشغيل بلا بيانات."
