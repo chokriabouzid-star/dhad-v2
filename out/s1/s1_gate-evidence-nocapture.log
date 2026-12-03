@@ -1,0 +1,38 @@
+    Finished `release` profile [optimized] target(s) in 0.04s
+     Running tests/oracle_v13.rs (target/release/build/dhad-v2/1114cade087e9066/out/oracle_v13-1114cade087e9066)
+
+running 2 tests
+test oracle_v13_full_prosody_space ... ignored, 144,967,680 atoms; run explicitly in --release for K1-b gate 2
+ORACLE mode=prosody-0 total=566280 diffs=0
+test oracle_v13_stage0_space ... ok
+
+test result: ok. 1 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/order_cases.rs (target/release/build/dhad-v2/31e7e27ceb38b066/out/order_cases-31e7e27ceb38b066)
+
+running 1 test
+ORDER_CASES 16/16
+test order_cases_match_expected_first_error ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/verify_cases.rs (target/release/build/dhad-v2/28c49b852457bb63/out/verify_cases-28c49b852457bb63)
+
+running 2 tests
+K1B_CASES_PHONETIC 26/26; ANCHORS 5/5
+K1B_CASES_CORE 26/26
+test k1b_cases_phonetic_hash_26_of_26_and_five_anchors ... ok
+test k1b_cases_core_hash_26_of_26 ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/verify_corpus.rs (target/release/build/dhad-v2/0492bbf12757c36d/out/verify_corpus-0492bbf12757c36d)
+
+running 2 tests
+K1B_CORPUS core 12472/12472
+test corpus_core_hash_12472_of_12472 ... ok
+K1B_CORPUS core+phonetic 12472/12472
+test corpus_both_hashes_12472_of_12472 ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.17s
+

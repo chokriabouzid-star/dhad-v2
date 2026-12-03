@@ -1,0 +1,4 @@
+=== cargo clippy --all-targets -- -D warnings ===
+    Checking dhad-v2 v0.1.0 (/home/user/s1/dhad-v2)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.09s
+clippy exit: 0

@@ -1,0 +1,132 @@
+=== cargo test (debug) ===
+   Compiling dhad-v2 v0.1.0 (/home/user/s1/dhad-v2)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.79s
+     Running unittests src/lib.rs (target/debug/build/dhad-v2/3f9758ea95485e0d/out/dhad_v2-3f9758ea95485e0d)
+
+running 3 tests
+test registry::tests::invalid_ranges ... ok
+test hash::tests::reserved_field_is_outside_both_formulas ... ok
+test registry::tests::valid_ranges ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/anchors.rs (target/debug/build/dhad-v2/6ce040802122ea9f/out/anchors-6ce040802122ea9f)
+
+running 2 tests
+test anchor_prefixes_match_brief ... ok
+test four_anchors_pass ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/formatting.rs (target/debug/build/dhad-v2/17c032f732662cc5/out/formatting-17c032f732662cc5)
+
+running 3 tests
+test error_display_carries_name_and_fields ... ok
+test rejected_display_carries_index_or_stream ... ok
+test serialize_stream_is_exact_le_concatenation ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/negative.rs (target/debug/build/dhad-v2/c7bbcb163c25cde6/out/negative-c7bbcb163c25cde6)
+
+running 19 tests
+test atom_bytes_are_le_and_roundtrip ... ok
+test core_hash_refuses_invalid_stream_with_index ... ok
+test i01_reserved_gap_1d_1f_rejected ... ok
+test i01_wasla_0023_rejected ... ok
+test i01_wasla_rejected_even_at_stream_level_with_index ... ok
+test i03_invalid_mark_combo_rejected ... ok
+test i05_hamza_above_on_beh_rejected ... ok
+test i04_multibit_or_unknown_flags_rejected ... ok
+test i05_hamza_above_on_waw_yeh_accepted ... ok
+test i05_hamza_above_on_hamza_rejected ... ok
+test i06_hamza_below_on_waw_rejected ... ok
+test i06_hamza_below_on_alef_accepted ... ok
+test i07_madda_on_beh_rejected ... ok
+test i07_madda_on_alef_accepted ... ok
+test i22_reserved_nonzero_rejected ... ok
+test i23_reserved_mark_bits_rejected ... ok
+test i26_wasla_flag_on_alef_accepted ... ok
+test i26_wasla_flag_on_beh_rejected ... ok
+test prosody_never_changes_core_hash ... ok
+
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/no_panic.rs (target/debug/build/dhad-v2/8aae18e3af5d74b2/out/no_panic-8aae18e3af5d74b2)
+
+running 3 tests
+test empty_and_single_edge_streams ... ok
+test random_atoms_never_panic_and_agree_with_oracle ... ok
+test random_streams_never_panic_in_hash_or_validation ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.07s
+
+     Running tests/oracle_v13.rs (target/debug/build/dhad-v2/fdb25199a5cbee71/out/oracle_v13-fdb25199a5cbee71)
+
+running 2 tests
+test oracle_v13_full_prosody_space ... ignored, 144,967,680 atoms; run explicitly in --release for K1-b gate 2
+test oracle_v13_stage0_space ... ok
+
+test result: ok. 1 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.08s
+
+     Running tests/order_cases.rs (target/debug/build/dhad-v2/35e7855f5b445de8/out/order_cases-35e7855f5b445de8)
+
+running 1 test
+test order_cases_match_expected_first_error ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/properties.rs (target/debug/build/dhad-v2/74bd82ecad7a25a5/out/properties-74bd82ecad7a25a5)
+
+running 2 tests
+test prosody_alone_changes_phonetic_not_core ... ok
+test base_marks_and_flags_each_change_both_hashes ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/prosody.rs (target/debug/build/dhad-v2/bbcd4ed5f945c543/out/prosody-bbcd4ed5f945c543)
+
+running 10 tests
+test i10_i11_i12_tanween_mutual_exclusion ... ok
+test i13_madd_not_with_tanween ... ok
+test i14_madd_normal_not_with_extended ... ok
+test i15_madd_requires_long_vowel_class ... ok
+test i16_neutral_and_small_require_zero_prosody ... ok
+test i18_i19_i20_tanween_excludes_matching_vowel ... ok
+test i21_superscript_alef_excludes_tanween ... ok
+test i24_sukun_excludes_tanween ... ok
+test i25_reserved_prosody_bits_are_zero ... ok
+test c4_input_too_large_boundary ... ok
+
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.35s
+
+     Running tests/vectors.rs (target/debug/build/dhad-v2/2605d47e3d58e389/out/vectors-2605d47e3d58e389)
+
+running 1 test
+test all_extracted_vectors_match_core_hash_v2 ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/verify_cases.rs (target/debug/build/dhad-v2/ee59e5d6442eba0e/out/verify_cases-ee59e5d6442eba0e)
+
+running 2 tests
+test k1b_cases_core_hash_26_of_26 ... ok
+test k1b_cases_phonetic_hash_26_of_26_and_five_anchors ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/verify_corpus.rs (target/debug/build/dhad-v2/6039b1e0450d8686/out/verify_corpus-6039b1e0450d8686)
+
+running 2 tests
+test corpus_core_hash_12472_of_12472 ... ok
+test corpus_both_hashes_12472_of_12472 ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.95s
+
+   Doc-tests dhad_v2
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+test exit: 0

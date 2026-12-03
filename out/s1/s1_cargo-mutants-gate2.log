@@ -1,0 +1,11 @@
+Found 146 mutants to test
+ok       Unmutated baseline in 8s build + 10s test
+MISSED   src/atom.rs:51:5: replace serialize_stream -> Vec<u8> with vec![] in 1s build + 4s test
+MISSED   src/atom.rs:51:5: replace serialize_stream -> Vec<u8> with vec![0] in 5s build + 3s test
+MISSED   src/atom.rs:51:5: replace serialize_stream -> Vec<u8> with vec![1] in 1s build + 2s test
+MISSED   src/error.rs:39:9: replace <impl fmt::Display for DhadError>::fmt -> fmt::Result with Ok(Default::default()) in 1s build + 2s test
+MISSED   src/error.rs:65:9: replace <impl fmt::Display for Rejected>::fmt -> fmt::Result with Ok(Default::default()) in 1s build + 2s test
+MISSED   src/validate.rs:32:58: replace | with ^ in 1s build + 3s test
+MISSED   src/validate.rs:32:43: replace | with ^ in 0s build + 2s test
+MISSED   src/validate.rs:33:39: replace | with ^ in 1s build + 2s test
+146 mutants tested in 5m: 8 missed, 136 caught, 2 unviable
