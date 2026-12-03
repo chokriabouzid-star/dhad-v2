@@ -48,3 +48,20 @@ cd crate && DHAD_VERIFY_DIR=../verify cargo test --release
 ```
 
 انسخ محتوى الملف كاملًا في ردك — المالك سينقله إليّ.
+
+---
+
+## إضافي إلزامي (D-06/D-07 — أُضيف 2026-12-03 بعد R1)
+
+### فحص سادس: G7 حتمية — **منفردًا، لا بالتوازي**
+```bash
+python3 tools/determinism.py crate verify
+# المتوقع: STABLE: all 10 runs identical after timing normalization
+```
+⚠️ شغّله **وحده**. عند التزامنه مع أمر آخر ظهر `DRIFT` (تجربة المستشار) — وهذا يعطي نتيجة كاذبة.
+
+### فحص سابع: بصمة قائمة الاختبارات (لا العدد وحده)
+```bash
+cd crate && cargo test --release -- --list 2>/dev/null | grep ': test$' | sort | sha256sum
+```
+سجّل البصمة الناتجة في تقريرك. العدد وحده (49) لا يقفل *أي* اختبارات نجحت.
