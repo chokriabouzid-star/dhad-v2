@@ -1,0 +1,11 @@
+target/
+target-*/
+mutants.out*/
+!mutants.out/
+out/logs/mutants/
+*.zip
+!SEALS/*.zip
+.cache/
+.DS_Store
+.env
+*.token

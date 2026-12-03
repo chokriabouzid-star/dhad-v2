@@ -1,0 +1,6 @@
+# source: base-characters.dhad-core-v2.json sha256=81de1d8f11c6ea683eaedbea52625efbf82b036ebb6f611a4a8d03d22047669d key=core_hash_v2
+# generated-by: tools/gen_k1a_data.py
+empty	dc9eb85bf0b81f6ca75ed420dec77ef9b22244497990f8e62c73ae2e10eb7eb3	-
+alef	103ad822a6a6eb80867ecb4525b538833fe45b2e0a5c270de9063539e09d08e3	0001,00,00,00
+beh	0e3eca62c11d3003ffd939da5d7abdbb8b56d8b084c09c33f098789cb5a136ea	0002,00,00,00
+beh_fatha	4e9469c4f789ee28cbe151eeed9dc9a8d75c266976c6d9bf8ba306dd3c006f42	0002,01,00,00

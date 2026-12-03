@@ -1,0 +1,17 @@
+# id	base_hex	marks_hex	flags_hex	reserved_hex	expected_first_error|OK	note  (prosody=0 في كل الحالات)
+o01	0002	0020	00	0001	InvalidMarkCombo	I03 قبل I22
+o02	0002	0000	03	0001	InvalidFlagCombo	I04 قبل I22
+o03	0002	0000	08	0001	ReservedFieldNonZero	I22 قبل I26
+o04	0002	0000	08	0000	InvalidFlagCombo	I26
+o05	0040	0001	00	0000	InvalidMarkCombo	I17-v2
+o06	0107	0010	00	0000	InvalidMarkCombo	I17-v2 رقم
+o07	0040	0001	00	0001	InvalidMarkCombo	I17 قبل I22
+o08	0040	0001	01	0000	InvalidFlagCombo	I05 قبل I17
+o09	010A	0001	00	0000	OK	الصغيرة ليست محايدة (I17-v2)
+o10	0023	0000	00	0000	UnmappedCodepoint	I02-v2
+o11	001E	0000	00	0001	UnmappedCodepoint	I01/I02 أولًا
+o12	0001	0001	08	0000	OK	ALEF+F_WASLA+FATHA
+o13	0001	0000	09	0000	InvalidFlagCombo	I04-v2
+o14	0020	0001	00	0000	OK	HAMZA يحمل علامة
+o15	0108	0000	00	0000	OK	رقم بلا علامات
+o16	0045	0020	00	0000	InvalidMarkCombo	I03 قبل I17

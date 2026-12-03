@@ -1,0 +1,35 @@
+{
+ "formula": "SHA-256(\"DHAD-SKEL-V2\" || n:u32 LE || per atom: base:u16 LE, flags:u8)  — marks, prosody, reserved excluded; flags NOT masked",
+ "status": "PROVISIONAL: computed by the reviewer in Python; Rust must reproduce; mismatch = report",
+ "anchors": [
+  {
+   "name": "فارغ",
+   "skeleton_hash_v2": "bf6bd8a64f3f2a745b10ec8956099f59abb4bb24792e49ca2a3f0fce71d1f66f"
+  },
+  {
+   "name": "ALEF",
+   "skeleton_hash_v2": "220b0c852574debe29c1a4d7e049c0fa229b3df25dedeae36b51728c83be3c58"
+  },
+  {
+   "name": "BEH",
+   "skeleton_hash_v2": "f907f865de53df00897aeaf86eab2a5feabf65f95b96c0f2c937594c68505b23"
+  },
+  {
+   "name": "BEH+FATHA (يجب أن يساوي BEH)",
+   "skeleton_hash_v2": "f907f865de53df00897aeaf86eab2a5feabf65f95b96c0f2c937594c68505b23"
+  },
+  {
+   "name": "ALEF+F_WASLA (يختلف عن ALEF)",
+   "skeleton_hash_v2": "deecea6b8f23ee69d00d02b0991f065210851e6f901de8b4fd3ab17739493a1b"
+  },
+  {
+   "name": "ALEF+HAMZA_ABOVE (يختلف عن ALEF)",
+   "skeleton_hash_v2": "b3f0116c7f6c46f32390fa333f3ef462c7d332decc20cde4c0c19326e064ce82"
+  }
+ ],
+ "measured": {
+  "core_equal_verses": 6180,
+  "skeleton_equal_verses": 6180,
+  "skeleton_mask07_equal_verses": 6180
+ }
+}

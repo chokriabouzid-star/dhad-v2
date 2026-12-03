@@ -1,0 +1,4 @@
+# استثناءات Tier A المعلنة — كل سطر: <البصمة الحالية المقبولة>  <المسار>
+# لا يُضاف سطر هنا إلا بقرار موثق (ENV-xx / D-xx) ومصادقة المراجع.
+# ENV-01: تغيّر work/qd/.git/index بعد تشغيل bootstrap_check.py (وقع 2026-12-02، غير محلول بعد)
+8692eca40fd4e9ca580f742e2bc8c19d0f16077872df9f6702b3d5b1dff3117f  baseline/K0-KIT/work/qd/.git/index

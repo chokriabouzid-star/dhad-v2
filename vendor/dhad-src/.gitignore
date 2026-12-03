@@ -1,0 +1,17 @@
+/target/
+*.swp
+*.swo
+.DS_Store
+__pycache__/
+*.pyc
+
+# Coverage artifacts
+/cobertura.xml
+
+# cargo-fuzz generated data
+/fuzz/artifacts/
+/fuzz/corpus/
+/fuzz/coverage/
+/fuzz/target/
+
+/fuzz_logs/
