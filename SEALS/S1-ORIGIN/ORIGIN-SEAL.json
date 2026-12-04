@@ -1,1 +1,22 @@
-{"file":"DHAD-BOOTSTRAP-S1.zip","size":6857886,"sha256":"3930c5825fac4cc79d0d10f30926505c84eac2f7a07325d8e3b9865c0b72d64c","verified":"2026-12-03","result":"checked:524 bad:0 known:0 ok:true","source":"Google Drive / owner folder"}
+{
+  "file": "DHAD-BOOTSTRAP-S1.zip",
+  "size_bytes": 6857886,
+  "source": "Google Drive — owner folder (shared 2026-12-03)",
+  "verified_at": "2026-12-03",
+  "decision": "D-15",
+  "policy": "archive stays in Drive; fingerprints stored here",
+  "fingerprints": {
+    "archive_sha256": "3930c5825fac4cc79d0d10f30926505c84eac2f7a07325d8e3b9865c0b72d64c",
+    "manifest_sha256": "02e20980b0effdde9a230d0884fd16cbe2d977df4388636da7036fb9b1cac340",
+    "tree_sha256": "731c9bde9773725b692f408aefa7227dadb50316c1ac2f94b161f8873474d648"
+  },
+  "verification": {
+    "checked": 524,
+    "bad": 0,
+    "known": 0,
+    "ok": true,
+    "tool": "tools/check_manifest.py"
+  },
+  "reproducibility_note": "archive_sha256 is NOT reproducible from content (zip stores timestamps). Use tree_sha256 for content verification.",
+  "related": ["D-13 (ENV-01 closed)", "D-15 (this policy)"]
+}
